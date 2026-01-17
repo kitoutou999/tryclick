@@ -1,0 +1,21 @@
+{
+  "Group": "fr.swordtales",
+  "Name": "HytaleTemplateTryClick",
+  "Version": "1.0.0",
+  "Description": "Un template de plugin Hytale propre et configurable",
+  "Authors": [
+    {
+      "Name": "SwordTales",
+      "Url": ""
+    }
+  ],
+  "Main": "fr.swordtales.template.ExamplePlugin",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*",
+    "Hytale:AssetModule": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true
+}

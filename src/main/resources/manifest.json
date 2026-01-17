@@ -1,0 +1,21 @@
+{
+  "Group": "${pluginGroup}",
+  "Name": "${pluginName}",
+  "Version": "${pluginVersion}",
+  "Description": "${pluginDescription}",
+  "Authors": [
+    {
+      "Name": "${pluginAuthor}",
+      "Url": ""
+    }
+  ],
+  "Main": "${mainClass}",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*",
+    "Hytale:AssetModule": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true
+}
